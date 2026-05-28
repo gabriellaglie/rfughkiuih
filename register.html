@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - Gaby's Kitchen</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo">
+            <h1>Gaby's Kitchen</h1>
+            <p>Lezatnya Masakan Rumahan</p>
+        </div>
+        <nav class="navbar">
+            <ul class="menu">
+                <li><a href="index.html">Beranda</a></li>
+                <li>
+                    <a href="menu1.html">Makanan Utama</a>
+                    <ul class="submenu">
+                        <li><a href="menu1.html#nasi">Nasi & Lauk</a></li>
+                        <li><a href="menu1.html#mie">Mie & Pasta</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="menu2.html">Makanan Ringan</a>
+                    <ul class="submenu">
+                        <li><a href="menu2.html#gorengan">Gorengan</a></li>
+                        <li><a href="menu2.html#bakaran">Bakaran</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="menu3.html">Minuman</a>
+                    <ul class="submenu">
+                        <li><a href="menu3.html#dingin">Minuman Dingin</a></li>
+                        <li><a href="menu3.html#panas">Minuman Panas</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="menu4.html">Dessert</a>
+                    <ul class="submenu">
+                        <li><a href="menu4.html#cake">Cake & Kue</a></li>
+                        <li><a href="menu4.html#puding">Puding & Jelly</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="menu5.html">Paket Hemat</a>
+                    <ul class="submenu">
+                        <li><a href="menu5.html#personal">Paket Personal</a></li>
+                        <li><a href="menu5.html#keluarga">Paket Keluarga</a></li>
+                    </ul>
+                </li>
+                <li><a href="register.html" class="active">Register</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="content">
+        <section class="register-section">
+            <h2>Daftar Akun Baru</h2>
+            <p class="register-desc">Bergabunglah dengan Gaby's Kitchen untuk mendapatkan penawaran eksklusif dan diskon spesial!</p>
+
+            <form class="register-form" action="#" method="post">
+                <div class="form-group">
+                    <label for="nama">Nama Lengkap</label>
+                    <input type="text" id="nama" name="nama" placeholder="Masukkan nama lengkap Anda" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="contoh@email.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="telepon">Nomor Telepon</label>
+                    <input type="tel" id="telepon" name="telepon" placeholder="0812-3456-7890" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" placeholder="Minimal 8 karakter" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="konfirmasi">Konfirmasi Password</label>
+                    <input type="password" id="konfirmasi" name="konfirmasi" placeholder="Ulangi password" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="alamat">Alamat Pengiriman</label>
+                    <textarea id="alamat" name="alamat" rows="3" placeholder="Masukkan alamat lengkap Anda" required></textarea>
+                </div>
+
+                <div class="form-group checkbox-group">
+                    <input type="checkbox" id="setuju" name="setuju" required>
+                    <label for="setuju">Saya setuju dengan syarat dan ketentuan yang berlaku</label>
+                </div>
+
+                <div class="form-buttons">
+                    <button type="submit" class="btn-submit">Daftar Sekarang</button>
+                    <button type="reset" class="btn-reset">Reset Form</button>
+                </div>
+            </form>
+
+            <p class="login-link">Sudah punya akun? <a href="#">Masuk di sini</a></p>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 Gaby's Kitchen. All Rights Reserved.</p>
+        <p>Hubungi Kami: 0812-3456-7890 | gabykitchen@email.com</p>
+    </footer>
+</body>
+</html>

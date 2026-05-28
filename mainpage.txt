@@ -1,0 +1,78 @@
+body {
+    margin: 0;
+    padding: 0;
+}
+
+.header {
+    padding: 15px 0;
+    text-align: center;
+    margin: 0;
+	background-image: url("header.jpg");
+	background-repeat:no-repeat;
+	background-size:cover;
+    font-family: 'Baloo 2', cursive;
+	font-size:23px;
+	color: #4A1E13;
+}
+
+.menu-bar {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    background: #FFDBE2;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.menubtn, .ayambtn, .nasibtn, .foodbtn {
+    color: white;
+    border: none;
+    cursor: pointer;
+    text-decoration: none;
+    font-size: 16px;
+    padding: 10px 20px;
+    display: inline-block;
+}
+
+.menubtn { background-color: #D98982; }
+.menubtn:hover { background-color: #F5D8D5; }
+
+.ayambtn { background-color: #854D40; }
+.ayambtn:hover { background-color: #F5D8D5; }
+
+.nasibtn, .foodbtn { background-color: #59ADC2; }
+.nasibtn:hover, .foodbtn:hover { background-color: #9FDCED; }
+
+.dropdown {
+    position: relative;
+}
+
+.dropdown-child {
+    display: none;
+    position: absolute;
+    background-color: #C28B82;
+    min-width: 150px;
+    top: 100%;
+    left: 0;
+    padding: 0;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.dropdown-child a {
+    color: #F5D8D5;
+    padding: 12px 15px;
+    display: block;
+    text-decoration: none;
+}
+
+.dropdown-child a:hover {
+    background-color: #F5D8D5;
+    color: #472A19;
+}
+
+.dropdown:hover .dropdown-child {
+    display: block;
+}
